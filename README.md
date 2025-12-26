@@ -31,7 +31,7 @@ HTML, CSS, and JavaScript.
 ## 🚀 Live Demo
 
 🔗 **Live Project:**  
-👉 https://deepali-kumari-iitp.github.io/interactive-color-mood-
+👉 https://deepali-kumari-iitp.github.io/interactive-color-mood-playground/
 
 
 
